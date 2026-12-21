@@ -1,6 +1,6 @@
 # Job Match & Application Tracker
 
-**An AI agent for evidence-based job discovery and application tracking.** It ranks vacancies against evidence from your work and projects, flags gaps and duplicates, and tracks each application through review. You decide whether to apply.
+**An AI-assisted system for finding relevant work and managing applications.** It compares vacancies against evidence from work and projects, explains the fit and gaps, and keeps the decision to apply with the candidate.
 
 ## What it does
 
@@ -8,6 +8,12 @@
 - Uses a candidate’s CV, verified project details and other approved evidence to draft role-specific materials. Unsupported claims are not a way to fill a keyword gap.
 - Keeps CV preparation and employer-form verification independent. When automatic verification cannot finish, an eligible application can still be handed back to the candidate with the prepared PDF and employer link.
 - Tracks materials and outcomes separately. Opening an employer link or approving a document does not mark an application as submitted.
+
+## How I use it
+
+The private version runs scheduled searches, brings new matches into an Opportunities view, and prepares materials for selected roles. I use the Review queue to check the draft and decide whether to apply. A separate inbox sync reconciles confirmed application updates with the tracker. It does not submit applications for me.
+
+The useful engineering challenge was making the steps independent: a missing employer link should not prevent a CV being prepared, and a stalled preparation should not stop new vacancies being discovered.
 
 ## System overview
 
