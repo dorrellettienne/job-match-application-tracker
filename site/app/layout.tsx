@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AutoApply HQ 2.0",
+  title: "Job Match",
   description: "Your private application control centre.",
   icons: {
     icon: "/favicon.svg",

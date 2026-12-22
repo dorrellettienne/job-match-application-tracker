@@ -1144,7 +1144,7 @@ export default function Home() {
 
       <aside className="sidebar">
 
-        <a className="brand" href="#overview"><span className="brand-mark">A</span><span>AutoApply <strong>HQ 2.0</strong></span></a>
+        <a className="brand" href="#overview"><span className="brand-mark">J</span><span>Job Match</span></a>
 
         <nav aria-label="Workspace">
 

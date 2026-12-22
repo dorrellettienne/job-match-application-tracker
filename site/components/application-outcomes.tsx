@@ -84,7 +84,7 @@ export function ApplicationOutcomes({ applicationId, onChange }: { applicationId
 
   return <section id={`outcome-tracker-${applicationId}`} className="outcome-tracker" aria-label="Application outcomes" tabIndex={-1}>
     <h3>Log an outcome</h3>
-    <p className="muted">Keep a dated record of replies and recruitment steps. These notes are private to your AutoApply workspace.</p>
+    <p className="muted">Keep a dated record of replies and recruitment steps. These notes are private to your Job Match workspace.</p>
     {records.length > 0 && <ol className="outcome-list">{records.map(record => <li key={record.id}>
       <div><strong>{outcomeLabels[record.outcome]}</strong><span>{formattedDate(record.outcomeDate)}</span></div>
       {record.notes && <p>{record.notes}</p>}

@@ -26,7 +26,7 @@ export function ManualContinuation({ employerUrl, applicationId, cvVersion, disa
   return <section aria-label="Manual application">
     {!confirmationOnly && <>
     <h3>Continue on the employer website</h3>
-    <p>You can apply on the employer website while AutoApply continues checking access. Automatic submission remains unavailable until those checks pass.</p>
+    <p>You can apply on the employer website while Job Match continues checking access. You review and submit on the employer’s site.</p>
     <ol>
       <li>Review your CV and saved answers on this page.</li>
       <li>Open the employer website{unverifiedForm ? ", confirm the job title and vacancy reference before uploading anything, then complete the form yourself" : " and complete any sign-in, questions and uploads yourself"}.</li>
