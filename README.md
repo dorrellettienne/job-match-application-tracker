@@ -1,12 +1,16 @@
 # Job Match & Application Tracker
 
-What happens when a CV is ready but the employer’s website blocks verification? I built this application tracker so the candidate can still review the draft and decide how to proceed.
+I built Job Match to compare vacancies against my experience, review tailored application materials and track employer replies. I decide which applications to submit.
 
-[Backend](backend/) · [Web interface source](site/) · [Fictional example](demo/manual-handoff.json)
+[Backend](backend/) · [Web interface source](site/) · [Manual handoff example](demo/manual-handoff.json)
 
-![Tern Labs example showing a reviewed CV, a rate-limited form and no submission](overview.png)
+![Opportunities showing job filters, match scores and the Interested and Skip actions](opportunities.png)
 
-*Workflow illustration based on the public sample record. This repository contains a source snapshot. The live workspace and candidate records stay private.*
+| Review application materials | Track submitted applications |
+| --- | --- |
+| [![Review queue with a Software Support Engineer application ready to check](review.png)](review.png) | [![Applied workspace with an acknowledged application and outcome controls](applied.png)](applied.png) |
+
+*Captured in Edge from the website running locally with [synthetic records](site/tests/fixture.ts). Select a screenshot to enlarge it.*
 
 ## What it does
 
