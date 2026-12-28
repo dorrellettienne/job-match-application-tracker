@@ -1,6 +1,12 @@
 # Job Match & Application Tracker
 
-**An AI-assisted system for finding relevant work and managing applications.** It compares vacancies against evidence from work and projects, explains the fit and gaps, and keeps the decision to apply with the candidate.
+What happens when a CV is ready but the employer’s website blocks verification? I built this application tracker so the candidate can still review the draft and decide how to proceed.
+
+[Backend](backend/) · [Web interface source](site/) · [Fictional example](demo/manual-handoff.json)
+
+![Tern Labs example showing a reviewed CV, a rate-limited form and no submission](overview.png)
+
+*Workflow illustration based on the public sample record. This repository contains a source snapshot. The live workspace and candidate records stay private.*
 
 ## What it does
 
@@ -44,3 +50,7 @@ flowchart LR
 ## Scope of this repository
 
 This is a portfolio source snapshot of a personal project built with AI assistance, not a hosted service or an installer. The [demo](demo/manual-handoff.json) is fictional and makes no external requests. The hosted workspace, deployment identifiers, credentials, candidate material and application records are not included. Use synthetic data and isolated settings when exploring the code.
+
+---
+
+**Related projects**  · [Booking Engine](https://github.com/dorrellettienne/booking-engine) · [Media MCP](https://github.com/dorrellettienne/media-mcp-demo)
